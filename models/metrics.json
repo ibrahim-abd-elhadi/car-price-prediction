@@ -1,0 +1,91 @@
+{
+  "best_model": "Gradient Boosting (depreciation target)",
+  "cv_comparison": [
+    {
+      "model": "Gradient Boosting",
+      "target": "depreciation",
+      "r2": 0.9698,
+      "r2_std": 0.0119,
+      "mae": 0.4825,
+      "rmse": 0.761,
+      "mape": 0.1318
+    },
+    {
+      "model": "XGBoost",
+      "target": "depreciation",
+      "r2": 0.9698,
+      "r2_std": 0.0106,
+      "mae": 0.4818,
+      "rmse": 0.7689,
+      "mape": 0.1325
+    },
+    {
+      "model": "Random Forest",
+      "target": "depreciation",
+      "r2": 0.9638,
+      "r2_std": 0.0157,
+      "mae": 0.5252,
+      "rmse": 0.8398,
+      "mape": 0.1439
+    },
+    {
+      "model": "Linear Regression",
+      "target": "depreciation",
+      "r2": 0.9506,
+      "r2_std": 0.023,
+      "mae": 0.596,
+      "rmse": 0.982,
+      "mape": 0.158
+    },
+    {
+      "model": "Linear Regression",
+      "target": "log price",
+      "r2": 0.9308,
+      "r2_std": 0.0158,
+      "mae": 0.7359,
+      "rmse": 1.1901,
+      "mape": 0.2599
+    },
+    {
+      "model": "Gradient Boosting",
+      "target": "log price",
+      "r2": 0.8946,
+      "r2_std": 0.1175,
+      "mae": 0.6165,
+      "rmse": 1.428,
+      "mape": 0.1496
+    },
+    {
+      "model": "XGBoost",
+      "target": "log price",
+      "r2": 0.8818,
+      "r2_std": 0.1372,
+      "mae": 0.6275,
+      "rmse": 1.5015,
+      "mape": 0.15
+    },
+    {
+      "model": "Random Forest",
+      "target": "log price",
+      "r2": 0.8736,
+      "r2_std": 0.1318,
+      "mae": 0.6856,
+      "rmse": 1.5771,
+      "mape": 0.1665
+    }
+  ],
+  "holdout": {
+    "r2": 0.9871,
+    "mae_lakh": 0.4303,
+    "rmse_lakh": 0.6612,
+    "mape": 0.1176
+  },
+  "holdout_linear_baseline": {
+    "r2": 0.9305,
+    "mae_lakh": 0.8252,
+    "rmse_lakh": 1.5375,
+    "mape": 0.2459
+  },
+  "n_train": 239,
+  "n_test": 60
+}
