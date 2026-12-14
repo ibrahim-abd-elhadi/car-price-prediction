@@ -1,7 +1,7 @@
 pandas>=2.0
 numpy>=1.26
-scikit-learn>=1.4
-xgboost>=2.0
+scikit-learn==1.6.1  # pinned: models/model.joblib was saved with this version
+xgboost==3.0.0
 matplotlib>=3.8
 seaborn>=0.13
 joblib>=1.3
